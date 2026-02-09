@@ -1,0 +1,40 @@
+{
+  "name": "2ip-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for fetching IP and network information from 2ip.io",
+  "main": "dist/server.js",
+  "type": "module",
+  "bin": {
+    "2ip-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "ip",
+    "2ip",
+    "network",
+    "geolocation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
